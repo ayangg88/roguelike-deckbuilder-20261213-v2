@@ -1,6 +1,8 @@
 # Bloom & Brine — Roguelike Deckbuilder of the Sunken Greenhouse
 
-![Reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/ayangg88/roguelike-deckbuilder-20261213-v2/reward.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/ayangg88/roguelike-deckbuilder-20261213-v2/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/ayangg88/roguelike-deckbuilder-20261213-v2/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original roguelike deckbuilder that runs offline in desktop Chrome
 from plain static files. You are a diver-gardener climbing 12 floors of a
@@ -48,7 +50,9 @@ Serve the `game/` folder with any static server and open `index.html`:
 node serve.ts        # then open http://localhost:8080
 ```
 
-Deterministic screenshot scenes: `?shot=combat|map|reward|boss&seed=7`.
+Deterministic screenshot scenes: `?shot=combat|map|reward|boss&seed=7`. The
+`screenshots/` folder holds stills of the combat, map, reward, and boss
+screens captured from those scenes.
 
 ## Source layout
 
